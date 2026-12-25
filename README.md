@@ -1,120 +1,44 @@
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=gabrielhvc&color=388bfd&style=flat-square&label=PROFILE+VIEWS)
-
 # Gabriel Caldeira
 
-### Senior Full-Stack & AI Systems Engineer
-**Building resilient distributed architectures, AI agent workflows & WebGL high-performance applications.**
+### Operações Digitais, Pricing, BI &amp; Automação com IA
+**The Duracell Company · Engenheiro Químico (UFSCar) · MBA em Gestão de Projetos (USP/ESALQ)**
 
 <p align="center">
+  <a href="https://gabrielhvc.github.io"><img src="https://img.shields.io/badge/Demo_Interativa_FinOps-06B6D4?style=flat-square&logo=googlechrome&logoColor=white" alt="Demo Interativa" /></a>
   <a href="https://www.linkedin.com/in/gabrielhvcaldeira/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://gabrielhvc-portifolio.lovable.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=safari&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://polyanalytics.com.br"><img src="https://img.shields.io/badge/PolyAnalytics_(Em_Produção)-10B981?style=flat-square&logo=postgresql&logoColor=white" alt="PolyAnalytics" /></a>
   <a href="mailto:gabrielhvc10@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Contributions-1.9k%2B%20%2F%20year-2ea44f?style=flat-square&logo=github&logoColor=white" alt="Contributions" />
-  <a href="https://github.com/gabrielhvc"><img src="https://img.shields.io/github/followers/gabrielhvc?label=Follow&style=social" alt="Followers" /></a>
 </p>
 
 </div>
 
 ---
 
-### 💻 About Me & Engineering Profile
+### Perfil Técnico &amp; Foco de Atuação
 
-```typescript
-import type { FullStackArchitect, AISystemsEngineer } from '@engineering/core';
+Unindo **Operações Comerciais &amp; Marketplaces** (Mercado Livre, Amazon, Shopee, TikTok Shop, Magalu) com **Engenharia Analítica e Automação Ponta a Ponta** (`Power BI/DAX`, `SQL`, `Python`, `APIs REST`, `MCP` e `Agentes de IA`).
 
-class GabrielCaldeira implements FullStackArchitect, AISystemsEngineer {
-  readonly name        = 'Gabriel Caldeira';
-  readonly role        = 'Senior Full-Stack & AI Systems Engineer';
-  readonly company     = 'The Duracell Company';
-  readonly location    = 'São Paulo, Brazil';
-  readonly throughput  = '1,950+ yearly contributions (8+ years active on GitHub)';
-  readonly coreDomains = [
-    'Distributed Full-Stack Architectures',
-    'Applied Speech AI & Autonomous RPA Agents',
-    'WebGL / WebGPU Real-Time 60FPS Graphics Engines'
-  ];
-  readonly techStack   = {
-    languages : ['TypeScript', 'JavaScript (ESNext)', 'Python 3.11+', 'SQL'],
-    frontend  : ['React', 'Next.js', 'Tailwind CSS', 'Vite', 'PixiJS 8'],
-    backend   : ['Node.js', 'Express', 'Supabase (RLS & Edge Functions)', 'PostgreSQL', 'WebSockets'],
-    ai_ml     : ['PyTorch', 'XTTS-v2 Voice Synthesis', 'LLM Agent Pipelines', 'Selenium / Playwright RPA'],
-    devOps    : ['Docker', 'Git / GitHub Actions', 'Redis Caching']
-  };
-}
-```
+- **The Duracell Company (11/2023 – Atual):** Supervisor de Operações Digitais, Pricing &amp; Inteligência de Dados — dashboards executivos em Power BI (DAX), scripts de conciliação em Python/SQL/VBA e estratégia de Buy Box/Pricing suportando expansão de receita digital de **+20% em 2024** e **&gt;50% em 2025**.
+- **Formação:** Bacharelado em Engenharia Química — **UFSCar** (`02/2025`, CREA-SP ativo) · MBA em Gestão de Projetos — **USP/ESALQ** (em andamento).
+- **Idiomas:** Português (Nativo) · Inglês Fluente (`TOEFL ITP`) · Espanhol Avançado.
 
 ---
 
-### 🛠️ Languages & Technologies
+### Demos &amp; Sistemas em Produção
 
-<code><img height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="JavaScript" title="JavaScript"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" alt="React" title="React"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" alt="Node.js" title="Node.js"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="Supabase" title="Supabase"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/postgresql/postgresql.png" alt="PostgreSQL" title="PostgreSQL"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" alt="Vite" title="Vite"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" alt="Git" title="Git"/></code>
+| Projeto | Acesso / Tipo | Arquitetura &amp; Impacto |
+| :--- | :--- | :--- |
+| [**Simulador FinOps &amp; Elasticidade Multi-Marketplace**](https://gabrielhvc.github.io) | **Demo Pública Interativa** | Comparador real de Unit Economics (ML Clássico/Premium, Amazon, Shopee), cálculo de ROAS Break-Even, matriz de sensibilidade de desconto × volume e exportação CSV. |
+| [**PolyAnalytics**](https://polyanalytics.com.br) | **Plataforma em Produção** | Ingestão contínua via APIs REST, modelagem relacional em PostgreSQL (Supabase), visualização em TypeScript/React e automação em Python. |
+| **Automação de Marketplace (MCP) &amp; Pipelines Auditáveis** | **Arquitetura Privada** | Servidores MCP conectados à API do Mercado Livre para auditoria de catálogo/margem e pipelines multi-agente em Python/SQLite com validação determinística. |
+| **Gráfica Ouro e Prata — ERP &amp; Controle de Margem** | **Sistema Privado** | Modelagem de unit economics por SKU, controle estatístico de perdas e gestão de produção sustentando **48%+ de margem média**. |
 
 ---
 
-### 🚀 Featured Open-Source Repositories
+### Stack Principal
 
-| Project | Stack | Description | Highlights |
-| :--- | :--- | :--- | :--- |
-| [**voice-clone-colab**](https://github.com/gabrielhvc/voice-clone-colab) | Python, PyTorch, XTTS-v2 | High-fidelity voice cloning studio notebook tailored for Google Colab environments. | Multi-language zero-shot speaker adaptation, audio preprocessing, automated checkpoint loading. |
-| [**linkedin-auto-job-applier**](https://github.com/gabrielhvc/linkedin-auto-job-applier-ai-master) | Python, Selenium, RPA | Autonomous RPA pipeline for opportunity tracking and automated workflow submission. | Headless scraping resilience, intelligent field resolution, robust rate-limiting controls. |
-
----
-
-### 🏢 Featured Architectures & Proprietary Systems (Case Studies)
-
-> Advanced systems built for real-time graphics, commercial operations, and quantitative pipelines.
-
-* 🎮 **Emberveil: Vigil of the Sunken Shore**  
-  *Top-down action survival roguelite engine built on PixiJS 8 & WebGL.*  
-  * *Architecture:* Custom game loop maintaining strict 60 FPS, spatial hash grid for collision detection, zero-allocation entity pooling to eliminate GC spikes, and dual-stick virtual gamepad with haptics.  
-  * *Stack:* TypeScript, PixiJS 8, Vite, WebGL, Howler.js audio bus.
-
-* 📊 **Polyanalytics & Market Intelligence (`polymarket`)**  
-  *High-throughput event streaming & analytics platform.*  
-  * *Architecture:* Real-time ingestion of prediction market orderbooks, WebSocket event listeners, and historical odds modeling.  
-  * *Stack:* Python, Next.js, PostgreSQL, Redis caching, statistical backtesting engines.
-
-* 🏭 **Gráfica Ouro e Prata ERP & Commercial Core (`graficaouroeprata`)**  
-  *End-to-end industrial management system for commercial printing operations.*  
-  * *Architecture:* Service order lifecycle tracking, inventory reconciliation, multi-stage production kanban, and fiscal/billing management.  
-  * *Stack:* React, TypeScript, Supabase (Row Level Security & Edge Functions), PostgreSQL.
-
-* 💼 **TrackerInvest / Cloud Financial Wallet (`my-supabase-wallet`)**  
-  *Multi-asset investment tracking and financial management platform.*  
-  * *Architecture:* Real-time portfolio valuation, automated dividend tracking, asset allocation rebalancing, and audit-proof ledger calculations.  
-  * *Stack:* TypeScript, React, Tailwind CSS, Supabase Backend-as-a-Service.
-
-* 🕊️ **Memorial Cristo Redentor Platform (`memorialcristoredentor`)**  
-  *Modern institutional portal and centralized management infrastructure.*  
-  * *Architecture:* High-availability web presence, responsive client portals, and secure record indexing.  
-  * *Stack:* React, Node.js, modern component architecture.
-
----
-
-### 📈 Activity & Metrics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gabrielhvc&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Gabriel Caldeira GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielhvc&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-</div>
-
----
-
-<div align="center">
-  <b>Let's build something remarkable together.</b><br/>
-  Connect on <a href="https://www.linkedin.com/in/gabrielhvcaldeira/">LinkedIn</a> or explore the <a href="https://gabrielhvc-portifolio.lovable.app/">Interactive Portfolio</a>.
-</div>
+- **Dados &amp; BI:** `Power BI (DAX, Power Query, ETL)` · `SQL (PostgreSQL, SQLite)` · `Excel Avançado (VBA)`
+- **Automação &amp; IA:** `Python (Pandas, APIs REST)` · `Agentes de IA` · `MCP (Model Context Protocol)` · `n8n` · `TypeScript / React`
+- **Processos &amp; Negócio:** `Unit Economics` · `Pricing Dinâmico &amp; Buy Box` · `PDCA / Kaizen` · `Lean Six Sigma Yellow Belt` · `BPMN` · `Scrum / Kanban`
